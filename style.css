@@ -1,0 +1,59 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+.wensite {
+  display: grid;
+  grid-template-columns: 25% 25% 25% 25%;
+  height: 100vh;
+  grid-template-areas: "nav nav nav nav" "sidebar  main main main " "sidebar container container container1" "sidebar footer footer footer";
+  grid-template-rows: 0.1fr 0.5fr 0.4fr 0.4fr 0.2fr;
+}
+/*nav bar start*/
+nav {
+  background-color: silver;
+  grid-area: nav;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+.menu ul {
+  list-style-type: none;
+  display: flex;
+}
+.logo {
+  cursor: pointer;
+}
+
+li a {
+  text-decoration: nones;
+  padding: 4px 25px;
+  display: block;
+  cursor: pointer;
+}
+li a:hover {
+  color: bisque;
+  text-shadow: 100px;
+}
+/*nav bar end*/
+
+.sidebar {
+  background-color: purple;
+  grid-area: sidebar;
+}
+.main {
+  background-color: greenyellow;
+  grid-area: main;
+}
+.container {
+  background-color: gainsboro;
+  grid-area: container;
+}
+.container1 {
+  background-color: lightcyan;
+  grid-area: container1;
+}
+footer {
+  background-color: lightcoral;
+  grid-area: footer;
+}
